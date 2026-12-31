@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "820260883654",
+    "firebase_url": "https://eco-halal-tracker-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "eco-halal-tracker",
+    "storage_bucket": "eco-halal-tracker.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:820260883654:android:c5258c8202f173c70f1bc7",
+        "android_client_info": {
+          "package_name": "com.example.eco_halal_tracker_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4x-Q9vXaL-9wLtj_SkHGME1KjbELpZuE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

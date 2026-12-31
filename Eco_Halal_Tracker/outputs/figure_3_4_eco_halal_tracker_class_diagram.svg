@@ -1,0 +1,247 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="956" viewBox="0 0 1600 956" role="img" aria-labelledby="title">
+<title id="title">Eco-Halal Tracker class diagram</title>
+<rect x="0" y="0" width="1600" height="956" fill="white"/>
+<rect x="44" y="29" width="216" height="85" fill="#ffffff" stroke="#444444"/>
+<rect x="45" y="30" width="214" height="31" fill="#ffffff"/>
+<text x="152" y="51" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111111" text-anchor="middle">AuthGate</text>
+<polyline points="44,61 260,61" fill="none" stroke="#444444" stroke-width="1.5" />
+<text x="53" y="80" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ build(context)</text>
+<rect x="300" y="29" width="216" height="94" fill="#ffffff" stroke="#444444"/>
+<rect x="301" y="30" width="214" height="31" fill="#ffffff"/>
+<text x="408" y="51" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111111" text-anchor="middle">AuthService</text>
+<polyline points="300,61 516,61" fill="none" stroke="#444444" stroke-width="1.5" />
+<text x="309" y="80" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ signUp(...)</text>
+<text x="309" y="98" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ signIn(...)</text>
+<text x="309" y="116" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ signOut()</text>
+<rect x="556" y="29" width="216" height="85" fill="#ffffff" stroke="#444444"/>
+<rect x="557" y="30" width="214" height="31" fill="#ffffff"/>
+<text x="664" y="51" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111111" text-anchor="middle">FirebaseAuth</text>
+<polyline points="556,61 772,61" fill="none" stroke="#444444" stroke-width="1.5" />
+<text x="565" y="80" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">«Firebase SDK»</text>
+<rect x="44" y="167" width="216" height="85" fill="#ffffff" stroke="#444444"/>
+<rect x="45" y="168" width="214" height="31" fill="#ffffff"/>
+<text x="152" y="189" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111111" text-anchor="middle">AdminScreen</text>
+<polyline points="44,199 260,199" fill="none" stroke="#444444" stroke-width="1.5" />
+<text x="53" y="218" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ uid: String</text>
+<text x="53" y="236" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ service: AdminService</text>
+<rect x="300" y="167" width="216" height="112" fill="#ffffff" stroke="#444444"/>
+<rect x="301" y="168" width="214" height="31" fill="#ffffff"/>
+<text x="408" y="189" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111111" text-anchor="middle">AdminService</text>
+<polyline points="300,199 516,199" fill="none" stroke="#444444" stroke-width="1.5" />
+<text x="309" y="218" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ watchAccess(uid)</text>
+<text x="309" y="236" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ loadStatistics()</text>
+<text x="309" y="254" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ renameProfile(...)</text>
+<text x="309" y="272" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ removeProfile(...)</text>
+<rect x="556" y="167" width="216" height="112" fill="#ffffff" stroke="#444444"/>
+<rect x="557" y="168" width="214" height="31" fill="#ffffff"/>
+<text x="664" y="189" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111111" text-anchor="middle">AdminStatistics</text>
+<polyline points="556,199 772,199" fill="none" stroke="#444444" stroke-width="1.5" />
+<text x="565" y="218" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ users: int</text>
+<text x="565" y="236" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ records: int</text>
+<text x="565" y="254" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ averageFootprint: double?</text>
+<text x="565" y="272" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ halalRate: double?</text>
+<rect x="44" y="305" width="216" height="85" fill="#ffffff" stroke="#444444"/>
+<rect x="45" y="306" width="214" height="31" fill="#ffffff"/>
+<text x="152" y="327" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111111" text-anchor="middle">AccountTools</text>
+<polyline points="44,337 260,337" fill="none" stroke="#444444" stroke-width="1.5" />
+<text x="53" y="356" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ uid: String</text>
+<rect x="300" y="305" width="216" height="85" fill="#ffffff" stroke="#444444"/>
+<rect x="301" y="306" width="214" height="31" fill="#ffffff"/>
+<text x="408" y="327" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111111" text-anchor="middle">FirebaseFirestore</text>
+<polyline points="300,337 516,337" fill="none" stroke="#444444" stroke-width="1.5" />
+<text x="309" y="356" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">«Firebase SDK»</text>
+<rect x="556" y="305" width="216" height="94" fill="#ffffff" stroke="#444444"/>
+<rect x="557" y="306" width="214" height="31" fill="#ffffff"/>
+<text x="664" y="327" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111111" text-anchor="middle">AppUserProfile</text>
+<polyline points="556,337 772,337" fill="none" stroke="#444444" stroke-width="1.5" />
+<text x="565" y="356" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ uid: String</text>
+<text x="565" y="374" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ name: String</text>
+<text x="565" y="392" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ email: String</text>
+<polyline points="260,89 300,89" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="5 4"/>
+<polyline points="293.18,93.18 300,89 293.18,84.82" fill="none" stroke="#333333" stroke-width="1.5" />
+<polyline points="516,89 556,89" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="5 4"/>
+<polyline points="549.18,93.18 556,89 549.18,84.82" fill="none" stroke="#333333" stroke-width="1.5" />
+<polyline points="260,227 300,227" fill="none" stroke="#333333" stroke-width="1.5" />
+<polyline points="293.18,231.18 300,227 293.18,222.82" fill="none" stroke="#333333" stroke-width="1.5" />
+<polyline points="516,227 556,227" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="5 4"/>
+<polyline points="549.18,231.18 556,227 549.18,222.82" fill="none" stroke="#333333" stroke-width="1.5" />
+<polyline points="408,279 408,305" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="5 4"/>
+<polyline points="403.82,298.18 408,305 412.18,298.18" fill="none" stroke="#333333" stroke-width="1.5" />
+<polyline points="152,305 152,252" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="5 4"/>
+<polyline points="156.18,258.82 152,252 147.82,258.82" fill="none" stroke="#333333" stroke-width="1.5" />
+<polyline points="408,123 408,153 782,153 782,368 772,368" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="5 4"/>
+<polyline points="778.82,363.82 772,368 778.82,372.18" fill="none" stroke="#333333" stroke-width="1.5" />
+<rect x="828" y="29" width="216" height="85" fill="#ffffff" stroke="#444444"/>
+<rect x="829" y="30" width="214" height="31" fill="#ffffff"/>
+<text x="936" y="51" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111111" text-anchor="middle">ScannerScreen</text>
+<polyline points="828,61 1044,61" fill="none" stroke="#444444" stroke-width="1.5" />
+<text x="837" y="80" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ build(context)</text>
+<rect x="1084" y="29" width="216" height="85" fill="#ffffff" stroke="#444444"/>
+<rect x="1085" y="30" width="214" height="31" fill="#ffffff"/>
+<text x="1192" y="51" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111111" text-anchor="middle">DashboardScreen</text>
+<polyline points="1084,61 1300,61" fill="none" stroke="#444444" stroke-width="1.5" />
+<text x="1093" y="80" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ build(context)</text>
+<rect x="1340" y="29" width="216" height="85" fill="#ffffff" stroke="#444444"/>
+<rect x="1341" y="30" width="214" height="31" fill="#ffffff"/>
+<text x="1448" y="51" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111111" text-anchor="middle">OpenFoodFactsService</text>
+<polyline points="1340,61 1556,61" fill="none" stroke="#444444" stroke-width="1.5" />
+<text x="1349" y="80" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ fetchProduct(barcode)</text>
+<rect x="828" y="167" width="216" height="85" fill="#ffffff" stroke="#444444"/>
+<rect x="829" y="168" width="214" height="31" fill="#ffffff"/>
+<text x="936" y="189" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111111" text-anchor="middle">RecommendationService</text>
+<polyline points="828,199 1044,199" fill="none" stroke="#444444" stroke-width="1.5" />
+<text x="837" y="218" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ recommend(...)</text>
+<rect x="1084" y="167" width="216" height="85" fill="#ffffff" stroke="#444444"/>
+<rect x="1085" y="168" width="214" height="31" fill="#ffffff"/>
+<text x="1192" y="189" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111111" text-anchor="middle">AnalysisService</text>
+<polyline points="1084,199 1300,199" fill="none" stroke="#444444" stroke-width="1.5" />
+<text x="1093" y="218" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ analyze(...)</text>
+<text x="1093" y="236" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">- _estimateCarbon(...)</text>
+<rect x="1340" y="167" width="216" height="94" fill="#ffffff" stroke="#444444"/>
+<rect x="1341" y="168" width="214" height="31" fill="#ffffff"/>
+<text x="1448" y="189" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111111" text-anchor="middle">ProductInfo</text>
+<polyline points="1340,199 1556,199" fill="none" stroke="#444444" stroke-width="1.5" />
+<text x="1349" y="218" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ barcode: String</text>
+<text x="1349" y="236" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ name: String</text>
+<text x="1349" y="254" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ nutrition: NutritionInfo</text>
+<rect x="1084" y="305" width="216" height="112" fill="#ffffff" stroke="#444444"/>
+<rect x="1085" y="306" width="214" height="31" fill="#ffffff"/>
+<text x="1192" y="327" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111111" text-anchor="middle">ProductAnalysis</text>
+<polyline points="1084,337 1300,337" fill="none" stroke="#444444" stroke-width="1.5" />
+<text x="1093" y="356" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ product: ProductInfo</text>
+<text x="1093" y="374" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ halalStatus: HalalStatus</text>
+<text x="1093" y="392" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ healthScore: int</text>
+<text x="1093" y="410" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ estimatedCarbon: double</text>
+<rect x="828" y="305" width="216" height="85" fill="#ffffff" stroke="#444444"/>
+<rect x="829" y="306" width="214" height="31" fill="#ffffff"/>
+<text x="936" y="327" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111111" text-anchor="middle">ProductRecommendation</text>
+<polyline points="828,337 1044,337" fill="none" stroke="#444444" stroke-width="1.5" />
+<text x="837" y="356" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ summary: String</text>
+<text x="837" y="374" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ alternatives: List&lt;…&gt;</text>
+<rect x="1340" y="305" width="216" height="94" fill="#ffffff" stroke="#444444"/>
+<rect x="1341" y="306" width="214" height="31" fill="#ffffff"/>
+<text x="1448" y="327" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111111" text-anchor="middle">IngredientResult</text>
+<polyline points="1340,337 1556,337" fill="none" stroke="#444444" stroke-width="1.5" />
+<text x="1349" y="356" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ name: String</text>
+<text x="1349" y="374" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ status: HalalStatus</text>
+<text x="1349" y="392" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ reason: String</text>
+<polyline points="1084,89 1044,89" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="5 4"/>
+<polyline points="1050.82,84.82 1044,89 1050.82,93.18" fill="none" stroke="#333333" stroke-width="1.5" />
+<polyline points="1300,89 1340,89" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="5 4"/>
+<polyline points="1333.18,93.18 1340,89 1333.18,84.82" fill="none" stroke="#333333" stroke-width="1.5" />
+<polyline points="1448,114 1448,167" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="5 4"/>
+<polyline points="1443.82,160.18 1448,167 1452.18,160.18" fill="none" stroke="#333333" stroke-width="1.5" />
+<polyline points="1192,114 1192,167" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="5 4"/>
+<polyline points="1187.82,160.18 1192,167 1196.18,160.18" fill="none" stroke="#333333" stroke-width="1.5" />
+<polyline points="1134,114 1134,138 936,138 936,167" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="5 4"/>
+<polyline points="931.82,160.18 936,167 940.18,160.18" fill="none" stroke="#333333" stroke-width="1.5" />
+<polyline points="936,252 936,305" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="5 4"/>
+<polyline points="931.82,298.18 936,305 940.18,298.18" fill="none" stroke="#333333" stroke-width="1.5" />
+<polyline points="1192,252 1192,305" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="5 4"/>
+<polyline points="1187.82,298.18 1192,305 1196.18,298.18" fill="none" stroke="#333333" stroke-width="1.5" />
+<polyline points="1300,365 1340,365" fill="none" stroke="#333333" stroke-width="1.5" />
+<polyline points="1333.18,369.18 1340,365 1333.18,360.82" fill="none" stroke="#333333" stroke-width="1.5" />
+<text x="1315" y="357" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222222">0..*</text>
+<polyline points="1300,325 1320,325 1320,252 1340,252" fill="none" stroke="#333333" stroke-width="1.5" />
+<polyline points="1333.18,256.18 1340,252 1333.18,247.82" fill="none" stroke="#333333" stroke-width="1.5" />
+<text x="1330" y="247" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222222">1</text>
+<rect x="44" y="658" width="216" height="94" fill="#ffffff" stroke="#444444"/>
+<rect x="45" y="659" width="214" height="31" fill="#ffffff"/>
+<text x="152" y="680" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111111" text-anchor="middle">ConsumptionRecord</text>
+<polyline points="44,690 260,690" fill="none" stroke="#444444" stroke-width="1.5" />
+<text x="53" y="709" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ consumedAt: DateTime</text>
+<text x="53" y="727" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ quantityGrams: double</text>
+<text x="53" y="745" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ halalStatus: HalalStatus</text>
+<rect x="44" y="520" width="216" height="85" fill="#ffffff" stroke="#444444"/>
+<rect x="45" y="521" width="214" height="31" fill="#ffffff"/>
+<text x="152" y="542" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111111" text-anchor="middle">ConsumptionService</text>
+<polyline points="44,552 260,552" fill="none" stroke="#444444" stroke-width="1.5" />
+<text x="53" y="571" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ load(userId)</text>
+<text x="53" y="589" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ add(...)</text>
+<rect x="300" y="520" width="216" height="94" fill="#ffffff" stroke="#444444"/>
+<rect x="301" y="521" width="214" height="31" fill="#ffffff"/>
+<text x="408" y="542" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111111" text-anchor="middle">AppDataController</text>
+<polyline points="300,552 516,552" fill="none" stroke="#444444" stroke-width="1.5" />
+<text x="309" y="571" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ logConsumption(...)</text>
+<text x="309" y="589" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ report(period, {now})</text>
+<text x="309" y="607" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ updateRequirements(...)</text>
+<rect x="556" y="520" width="216" height="85" fill="#ffffff" stroke="#444444"/>
+<rect x="557" y="521" width="214" height="31" fill="#ffffff"/>
+<text x="664" y="542" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111111" text-anchor="middle">ReportService</text>
+<polyline points="556,552 772,552" fill="none" stroke="#444444" stroke-width="1.5" />
+<text x="565" y="571" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ build(...)</text>
+<rect x="556" y="658" width="216" height="112" fill="#ffffff" stroke="#444444"/>
+<rect x="557" y="659" width="214" height="31" fill="#ffffff"/>
+<text x="664" y="680" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111111" text-anchor="middle">ConsumptionReport</text>
+<polyline points="556,690 772,690" fill="none" stroke="#444444" stroke-width="1.5" />
+<text x="565" y="709" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ period: ReportPeriod</text>
+<text x="565" y="727" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ records: List&lt;…&gt;</text>
+<text x="565" y="745" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ totalCarbon: double</text>
+<text x="565" y="763" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ halalRate: int</text>
+<rect x="556" y="796" width="216" height="94" fill="#ffffff" stroke="#444444"/>
+<rect x="557" y="797" width="214" height="31" fill="#ffffff"/>
+<text x="664" y="818" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111111" text-anchor="middle">DailyConsumptionTotal</text>
+<polyline points="556,828 772,828" fill="none" stroke="#444444" stroke-width="1.5" />
+<text x="565" y="847" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ date: DateTime</text>
+<text x="565" y="865" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ items: int</text>
+<text x="565" y="883" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ sugar: double</text>
+<rect x="300" y="796" width="216" height="85" fill="#ffffff" stroke="#444444"/>
+<rect x="301" y="797" width="214" height="31" fill="#ffffff"/>
+<text x="408" y="818" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111111" text-anchor="middle">ReportsScreen</text>
+<polyline points="300,828 516,828" fill="none" stroke="#444444" stroke-width="1.5" />
+<text x="309" y="847" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ controller: AppDataController</text>
+<polyline points="300,580 260,580" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="5 4"/>
+<polyline points="266.82,575.82 260,580 266.82,584.18" fill="none" stroke="#333333" stroke-width="1.5" />
+<polyline points="516,580 556,580" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="5 4"/>
+<polyline points="549.18,584.18 556,580 549.18,575.82" fill="none" stroke="#333333" stroke-width="1.5" />
+<polyline points="152,605 152,658" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="5 4"/>
+<polyline points="147.82,651.18 152,658 156.18,651.18" fill="none" stroke="#333333" stroke-width="1.5" />
+<polyline points="664,605 664,658" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="5 4"/>
+<polyline points="659.82,651.18 664,658 668.18,651.18" fill="none" stroke="#333333" stroke-width="1.5" />
+<polyline points="556,718 260,718" fill="none" stroke="#333333" stroke-width="1.5" />
+<polyline points="266.82,713.82 260,718 266.82,722.18" fill="none" stroke="#333333" stroke-width="1.5" />
+<text x="267" y="710" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222222">0..*</text>
+<polyline points="664,770 664,796" fill="none" stroke="#333333" stroke-width="1.5" />
+<polyline points="659.82,789.18 664,796 668.18,789.18" fill="none" stroke="#333333" stroke-width="1.5" />
+<text x="671" y="790" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222222">0..*</text>
+<rect x="828" y="520" width="216" height="85" fill="#ffffff" stroke="#444444"/>
+<rect x="829" y="521" width="214" height="31" fill="#ffffff"/>
+<text x="936" y="542" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111111" text-anchor="middle">AccountScreen</text>
+<polyline points="828,552 1044,552" fill="none" stroke="#444444" stroke-width="1.5" />
+<text x="837" y="571" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ controller: AppDataController</text>
+<rect x="1340" y="520" width="216" height="85" fill="#ffffff" stroke="#444444"/>
+<rect x="1341" y="521" width="214" height="31" fill="#ffffff"/>
+<text x="1448" y="542" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111111" text-anchor="middle">ProfileService</text>
+<polyline points="1340,552 1556,552" fill="none" stroke="#444444" stroke-width="1.5" />
+<text x="1349" y="571" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ load(userId)</text>
+<text x="1349" y="589" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ save(userId, requirements)</text>
+<rect x="1340" y="658" width="216" height="94" fill="#ffffff" stroke="#444444"/>
+<rect x="1341" y="659" width="214" height="31" fill="#ffffff"/>
+<text x="1448" y="680" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111111" text-anchor="middle">UserHealthRequirements</text>
+<polyline points="1340,690 1556,690" fill="none" stroke="#444444" stroke-width="1.5" />
+<text x="1349" y="709" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ hasDiabetes: bool</text>
+<text x="1349" y="727" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ hasHighCholesterol: bool</text>
+<text x="1349" y="745" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ managingWeight: bool</text>
+<rect x="1084" y="796" width="216" height="85" fill="#ffffff" stroke="#444444"/>
+<rect x="1085" y="797" width="214" height="31" fill="#ffffff"/>
+<text x="1192" y="818" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111111" text-anchor="middle">DailyStreakCard</text>
+<polyline points="1084,828 1300,828" fill="none" stroke="#444444" stroke-width="1.5" />
+<text x="1093" y="847" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#111111">+ userId: String</text>
+<polyline points="1448,605 1448,658" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="5 4"/>
+<polyline points="1443.82,651.18 1448,658 1452.18,651.18" fill="none" stroke="#333333" stroke-width="1.5" />
+<polyline points="828,545 793,545 793,502 408,502 408,520" fill="none" stroke="#333333" stroke-width="1.5" />
+<polyline points="403.82,513.18 408,520 412.18,513.18" fill="none" stroke="#333333" stroke-width="1.5" />
+<polyline points="457,520 457,487 1448,487 1448,520" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="5 4"/>
+<polyline points="1443.82,513.18 1448,520 1452.18,513.18" fill="none" stroke="#333333" stroke-width="1.5" />
+<polyline points="880,520 880,470 152,470 152,390" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="5 4"/>
+<polyline points="156.18,396.82 152,390 147.82,396.82" fill="none" stroke="#333333" stroke-width="1.5" />
+<polyline points="1084,29 1084,17 1577,17 1577,760 1192,760 1192,796" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="5 4"/>
+<polyline points="1187.82,789.18 1192,796 1196.18,789.18" fill="none" stroke="#333333" stroke-width="1.5" />
+<polyline points="1084,866 800,866 800,457 408,457 408,390" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="5 4"/>
+<polyline points="412.18,396.82 408,390 403.82,396.82" fill="none" stroke="#333333" stroke-width="1.5" />
+<polyline points="516,109 524,109 524,349 516,349" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="5 4"/>
+<polyline points="522.82,344.82 516,349 522.82,353.18" fill="none" stroke="#333333" stroke-width="1.5" />
+<polyline points="408,796 408,614" fill="none" stroke="#333333" stroke-width="1.5" />
+<polyline points="412.18,620.82 408,614 403.82,620.82" fill="none" stroke="#333333" stroke-width="1.5" />
+<text x="800" y="933" font-family="Times New Roman, serif" font-style="italic" font-size="23" font-weight="400" fill="#111111" text-anchor="middle">Figure 3.4: Class Diagram of Eco-Halal Tracker</text>
+</svg>

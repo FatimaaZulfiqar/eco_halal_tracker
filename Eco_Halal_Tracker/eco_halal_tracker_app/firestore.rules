@@ -1,0 +1,100 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function ownsUserData(userId) {
+      return request.auth != null && request.auth.uid == userId;
+    }
+
+    function isAdmin() {
+      return request.auth != null &&
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid));
+    }
+
+    function profileRemoved(userId) {
+      let path = /databases/$(database)/documents/users/$(userId);
+      return exists(path) && get(path).data.get('removed', false) == true;
+    }
+
+    function isActiveUser() {
+      return request.auth != null && !profileRemoved(request.auth.uid);
+    }
+
+    function validName(name) {
+      return name is string && name.size() > 0 && name.size() <= 100;
+    }
+
+    match /admins/{userId} {
+      allow get: if ownsUserData(userId);
+    }
+
+    match /appConfig/global {
+      allow get: if isActiveUser() || isAdmin();
+      allow create, update: if isAdmin()
+        && request.resource.data.keys().hasOnly([
+          'announcement', 'suggestions'
+        ])
+        && request.resource.data.announcement is string
+        && request.resource.data.announcement.size() <= 300
+        && request.resource.data.suggestions is string
+        && request.resource.data.suggestions.size() <= 1500;
+    }
+
+    // The admin overview reads the consumption collection group.
+    match /{path=**}/consumption/{recordId} {
+      allow list: if isAdmin();
+    }
+
+    match /users/{userId} {
+      allow get: if ownsUserData(userId) || isAdmin();
+      allow list: if isAdmin();
+      allow create: if ownsUserData(userId)
+        && !request.resource.data.keys().hasAny(['removed'])
+        && request.resource.data.get('role', 'user') == 'user';
+      allow update: if ownsUserData(userId)
+        && resource.data.get('removed', false) != true
+        && !request.resource.data.diff(resource.data).affectedKeys()
+          .hasAny(['removed', 'role']);
+      allow update: if isAdmin() && resource.data.get('removed', false) != true
+        && (
+          (request.resource.data.diff(resource.data).affectedKeys().hasOnly(['name'])
+            && validName(request.resource.data.name))
+          || (request.resource.data.keys().hasOnly(['removed'])
+            && request.resource.data.removed == true
+            && !exists(/databases/$(database)/documents/admins/$(userId)))
+        );
+
+      match /engagement/daily {
+        function validVisit() {
+          let next = request.resource.data;
+          return next.keys().hasOnly(['score', 'streak', 'lastVisitAt'])
+            && next.score is int
+            && next.streak is int
+            && next.lastVisitAt == request.time;
+        }
+
+        function validDailyUpdate() {
+          let lastDay = resource.data.lastVisitAt.date();
+          let today = request.time.date();
+          return today > lastDay
+            && request.resource.data.score == resource.data.score + 10
+            && request.resource.data.streak ==
+              (today == lastDay + duration.value(1, 'd')
+                ? resource.data.streak + 1
+                : 1);
+        }
+
+        allow get: if ownsUserData(userId) && !profileRemoved(userId);
+        allow create: if ownsUserData(userId) && !profileRemoved(userId) && validVisit()
+          && request.resource.data.score == 10
+          && request.resource.data.streak == 1;
+        allow update: if ownsUserData(userId) && !profileRemoved(userId) && validVisit()
+          && validDailyUpdate();
+      }
+
+      match /consumption/{recordId} {
+        allow create, read, update, delete: if ownsUserData(userId) && !profileRemoved(userId);
+      }
+    }
+  }
+}

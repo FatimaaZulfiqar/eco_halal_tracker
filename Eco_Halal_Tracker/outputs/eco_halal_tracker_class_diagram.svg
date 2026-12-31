@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2200" height="1550" viewBox="0 0 2200 1550">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#0E3F73"/></marker>
+    <style>
+      .heading{font:900 42px Arial, sans-serif; fill:#fff;}
+      .sub{font:600 20px Arial, sans-serif; fill:#C7D7D1;}
+      .title{font:800 20px Arial, sans-serif; fill:#07110D;}
+      .item{font:500 17px Arial, sans-serif; fill:#18221D;}
+      .label{font:700 15px Arial, sans-serif; fill:#0E3F73;}
+      .groupTitle{font:900 24px Arial, sans-serif; fill:#19B36B;}
+    </style>
+  </defs>
+  <rect width="2200" height="1550" fill="#07110D"/>
+  <text x="60" y="70" class="heading">Eco-Halal Tracker - Class Diagram</text>
+  <text x="60" y="108" class="sub">Flutter app structure: authentication, dashboard/scanner, activity input, account, services, and models</text>
+
+  <text x="70" y="170" class="groupTitle">Application &amp; Navigation</text>
+  <g class="box">
+    <rect x="70" y="195" width="300" height="110" rx="14" fill="#ffffff" stroke="#19B36B" stroke-width="3"/>
+    <rect x="70" y="195" width="300" height="38" rx="14" fill="#19B36B"/>
+    <text x="86" y="221" class="title">EcoHalalTrackerApp</text>
+    <text x="86" y="249" class="item">+firebaseReady: bool</text><text x="86" y="271" class="item">+build(context)</text>
+  </g>
+  <g class="box">
+    <rect x="430" y="195" width="280" height="110" rx="14" fill="#ffffff" stroke="#1B78D4" stroke-width="3"/>
+    <rect x="430" y="195" width="280" height="38" rx="14" fill="#1B78D4"/>
+    <text x="446" y="221" class="title">AuthGate</text>
+    <text x="446" y="249" class="item">+authStateChanges</text><text x="446" y="271" class="item">+routes login/app shell</text>
+  </g>
+  <g class="box">
+    <rect x="790" y="195" width="260" height="110" rx="14" fill="#ffffff" stroke="#19B36B" stroke-width="3"/>
+    <rect x="790" y="195" width="260" height="38" rx="14" fill="#19B36B"/>
+    <text x="806" y="221" class="title">AppShell</text>
+    <text x="806" y="249" class="item">+Home tab</text><text x="806" y="271" class="item">+Daily Log tab</text><text x="806" y="293" class="item">+Account tab</text>
+  </g>
+
+  <text x="70" y="390" class="groupTitle">Authentication</text>
+  <g class="box">
+    <rect x="70" y="415" width="270" height="130" rx="14" fill="#ffffff" stroke="#1B78D4" stroke-width="3"/>
+    <rect x="70" y="415" width="270" height="38" rx="14" fill="#1B78D4"/>
+    <text x="86" y="441" class="title">LoginScreen</text>
+    <text x="86" y="469" class="item">+email field</text><text x="86" y="491" class="item">+password field</text><text x="86" y="513" class="item">+signIn()</text>
+  </g>
+  <g class="box">
+    <rect x="380" y="415" width="290" height="150" rx="14" fill="#ffffff" stroke="#1B78D4" stroke-width="3"/>
+    <rect x="380" y="415" width="290" height="38" rx="14" fill="#1B78D4"/>
+    <text x="396" y="441" class="title">SignupScreen</text>
+    <text x="396" y="469" class="item">+name/email/password</text><text x="396" y="491" class="item">+signUp()</text><text x="396" y="513" class="item">+stores profile</text>
+  </g>
+  <g class="box">
+    <rect x="720" y="415" width="320" height="170" rx="14" fill="#ffffff" stroke="#19B36B" stroke-width="3"/>
+    <rect x="720" y="415" width="320" height="38" rx="14" fill="#19B36B"/>
+    <text x="736" y="441" class="title">AuthService</text>
+    <text x="736" y="469" class="item">-FirebaseAuth</text><text x="736" y="491" class="item">-FirebaseFirestore</text><text x="736" y="513" class="item">+signUp()</text><text x="736" y="535" class="item">+signIn()</text><text x="736" y="557" class="item">+signOut()</text>
+  </g>
+  <g class="box">
+    <rect x="1090" y="415" width="300" height="150" rx="14" fill="#ffffff" stroke="#19B36B" stroke-width="3"/>
+    <rect x="1090" y="415" width="300" height="38" rx="14" fill="#19B36B"/>
+    <text x="1106" y="441" class="title">AppUserProfile</text>
+    <text x="1106" y="469" class="item">+uid: String</text><text x="1106" y="491" class="item">+name: String</text><text x="1106" y="513" class="item">+email: String</text><text x="1106" y="535" class="item">+profileStored: bool</text>
+  </g>
+
+  <text x="70" y="690" class="groupTitle">Home / Scanning Module</text>
+  <g class="box">
+    <rect x="70" y="715" width="320" height="170" rx="14" fill="#ffffff" stroke="#19B36B" stroke-width="3"/>
+    <rect x="70" y="715" width="320" height="38" rx="14" fill="#19B36B"/>
+    <text x="86" y="741" class="title">DashboardScreen</text>
+    <text x="86" y="769" class="item">+analyzeBarcode()</text><text x="86" y="791" class="item">+scanWithCamera()</text><text x="86" y="813" class="item">+shows scores/results</text><text x="86" y="835" class="item">+recent scans</text>
+  </g>
+  <g class="box">
+    <rect x="450" y="715" width="280" height="130" rx="14" fill="#ffffff" stroke="#1B78D4" stroke-width="3"/>
+    <rect x="450" y="715" width="280" height="38" rx="14" fill="#1B78D4"/>
+    <text x="466" y="741" class="title">ScannerScreen</text>
+    <text x="466" y="769" class="item">+MobileScanner</text><text x="466" y="791" class="item">+detect barcode</text><text x="466" y="813" class="item">+returns barcode</text>
+  </g>
+  <g class="box">
+    <rect x="790" y="715" width="340" height="150" rx="14" fill="#ffffff" stroke="#19B36B" stroke-width="3"/>
+    <rect x="790" y="715" width="340" height="38" rx="14" fill="#19B36B"/>
+    <text x="806" y="741" class="title">OpenFoodFactsService</text>
+    <text x="806" y="769" class="item">+fetchProduct(barcode)</text><text x="806" y="791" class="item">+maps API response</text><text x="806" y="813" class="item">+returns ProductInfo</text>
+  </g>
+  <g class="box">
+    <rect x="1190" y="715" width="330" height="170" rx="14" fill="#ffffff" stroke="#19B36B" stroke-width="3"/>
+    <rect x="1190" y="715" width="330" height="38" rx="14" fill="#19B36B"/>
+    <text x="1206" y="741" class="title">AnalysisService</text>
+    <text x="1206" y="769" class="item">+analyze()</text><text x="1206" y="791" class="item">-classifyIngredient()</text><text x="1206" y="813" class="item">-estimateCarbon()</text><text x="1206" y="835" class="item">-healthMessages()</text>
+  </g>
+  <g class="box">
+    <rect x="1580" y="715" width="310" height="150" rx="14" fill="#ffffff" stroke="#1B78D4" stroke-width="3"/>
+    <rect x="1580" y="715" width="310" height="38" rx="14" fill="#1B78D4"/>
+    <text x="1596" y="741" class="title">UserHealthRequirements</text>
+    <text x="1596" y="769" class="item">+diabeticFriendly</text><text x="1596" y="791" class="item">+obesityFriendly</text><text x="1596" y="813" class="item">+cholesterolFriendly</text>
+  </g>
+
+  <text x="70" y="1010" class="groupTitle">Activity Input Module</text>
+  <g class="box">
+    <rect x="70" y="1035" width="340" height="190" rx="14" fill="#ffffff" stroke="#19B36B" stroke-width="3"/>
+    <rect x="70" y="1035" width="340" height="38" rx="14" fill="#19B36B"/>
+    <text x="86" y="1061" class="title">DailyIntakeScreen</text>
+    <text x="86" y="1089" class="item">+saveEntry()</text><text x="86" y="1111" class="item">+food intake form</text><text x="86" y="1133" class="item">+activity duration</text><text x="86" y="1155" class="item">+today summary</text>
+  </g>
+  <g class="box">
+    <rect x="470" y="1035" width="330" height="230" rx="14" fill="#ffffff" stroke="#1B78D4" stroke-width="3"/>
+    <rect x="470" y="1035" width="330" height="38" rx="14" fill="#1B78D4"/>
+    <text x="486" y="1061" class="title">DailyEntry</text>
+    <text x="486" y="1089" class="item">+foodName</text><text x="486" y="1111" class="item">+mealType / halalStatus</text><text x="486" y="1133" class="item">+calories / carbs / sugar</text><text x="486" y="1155" class="item">+fat / saturatedFat</text><text x="486" y="1177" class="item">+cholesterol / sodium</text><text x="486" y="1199" class="item">+protein / fiber</text><text x="486" y="1221" class="item">+activity / notes</text>
+  </g>
+  <g class="box">
+    <rect x="860" y="1035" width="310" height="150" rx="14" fill="#ffffff" stroke="#19B36B" stroke-width="3"/>
+    <rect x="860" y="1035" width="310" height="38" rx="14" fill="#19B36B"/>
+    <text x="876" y="1061" class="title">DailyTotals</text>
+    <text x="876" y="1089" class="item">+calories</text><text x="876" y="1111" class="item">+sugar</text><text x="876" y="1133" class="item">+cholesterol</text><text x="876" y="1155" class="item">+fat / duration</text><text x="876" y="1177" class="item">+fromEntries()</text>
+  </g>
+  <g class="box">
+    <rect x="1230" y="1035" width="320" height="150" rx="14" fill="#ffffff" stroke="#1B78D4" stroke-width="3"/>
+    <rect x="1230" y="1035" width="320" height="38" rx="14" fill="#1B78D4"/>
+    <text x="1246" y="1061" class="title">AccountScreen</text>
+    <text x="1246" y="1089" class="item">+user profile</text><text x="1246" y="1111" class="item">+health preferences</text><text x="1246" y="1133" class="item">+Firebase profile</text><text x="1246" y="1155" class="item">+signOut()</text>
+  </g>
+
+  <text x="70" y="1350" class="groupTitle">Domain Models</text>
+  <g class="box">
+    <rect x="70" y="1375" width="300" height="130" rx="14" fill="#ffffff" stroke="#19B36B" stroke-width="3"/>
+    <rect x="70" y="1375" width="300" height="38" rx="14" fill="#19B36B"/>
+    <text x="86" y="1401" class="title">ProductInfo</text>
+    <text x="86" y="1429" class="item">+barcode / name / brand</text><text x="86" y="1451" class="item">+ingredientsText</text><text x="86" y="1473" class="item">+NutritionInfo</text>
+  </g>
+  <g class="box">
+    <rect x="430" y="1375" width="310" height="130" rx="14" fill="#ffffff" stroke="#1B78D4" stroke-width="3"/>
+    <rect x="430" y="1375" width="310" height="38" rx="14" fill="#1B78D4"/>
+    <text x="446" y="1401" class="title">NutritionInfo</text>
+    <text x="446" y="1429" class="item">+energyKcal / sugars</text><text x="446" y="1451" class="item">+carbs / fat / satFat</text><text x="446" y="1473" class="item">+salt</text>
+  </g>
+  <g class="box">
+    <rect x="800" y="1375" width="330" height="130" rx="14" fill="#ffffff" stroke="#19B36B" stroke-width="3"/>
+    <rect x="800" y="1375" width="330" height="38" rx="14" fill="#19B36B"/>
+    <text x="816" y="1401" class="title">ProductAnalysis</text>
+    <text x="816" y="1429" class="item">+halalStatus</text><text x="816" y="1451" class="item">+healthScore / ecoScore</text><text x="816" y="1473" class="item">+overallScore</text>
+  </g>
+  <g class="box">
+    <rect x="1190" y="1375" width="310" height="130" rx="14" fill="#ffffff" stroke="#1B78D4" stroke-width="3"/>
+    <rect x="1190" y="1375" width="310" height="38" rx="14" fill="#1B78D4"/>
+    <text x="1206" y="1401" class="title">IngredientResult</text>
+    <text x="1206" y="1429" class="item">+name</text><text x="1206" y="1451" class="item">+HalalStatus</text><text x="1206" y="1473" class="item">+reason</text>
+  </g>
+  <g class="box">
+    <rect x="1560" y="1375" width="280" height="130" rx="14" fill="#ffffff" stroke="#1B78D4" stroke-width="3"/>
+    <rect x="1560" y="1375" width="280" height="38" rx="14" fill="#1B78D4"/>
+    <text x="1576" y="1401" class="title">HealthMessage</text>
+    <text x="1576" y="1429" class="item">+title</text><text x="1576" y="1451" class="item">+message</text><text x="1576" y="1473" class="item">+HealthRisk</text>
+  </g>
+
+  <g><path d="M 370 250 C 400 250, 400 250, 430 250" fill="none" stroke="#0E3F73" stroke-width="2.4" marker-end="url(#arrow)"/></g> <g><path d="M 710 250 C 750 250, 750 250, 790 250" fill="none" stroke="#0E3F73" stroke-width="2.4" marker-end="url(#arrow)"/></g>
+  <g><path d="M 520 305 C 362.5 305, 362.5 415, 205 415" fill="none" stroke="#0E3F73" stroke-width="2.4" marker-end="url(#arrow)"/></g> <g><path d="M 520 305 C 522.5 305, 522.5 415, 525 415" fill="none" stroke="#0E3F73" stroke-width="2.4" marker-end="url(#arrow)"/></g> <g><path d="M 670 490 C 695 490, 695 490, 720 490" fill="none" stroke="#0E3F73" stroke-width="2.4" marker-end="url(#arrow)"/></g> <g><path d="M 1040 490 C 1065 490, 1065 490, 1090 490" fill="none" stroke="#0E3F73" stroke-width="2.4" marker-end="url(#arrow)"/></g>
+  <g><path d="M 930 305 C 580 305, 580 715, 230 715" fill="none" stroke="#0E3F73" stroke-width="2.4" marker-end="url(#arrow)"/></g> <g><path d="M 930 305 C 585 305, 585 1035, 240 1035" fill="none" stroke="#0E3F73" stroke-width="2.4" marker-end="url(#arrow)"/></g> <g><path d="M 930 305 C 1160 305, 1160 1035, 1390 1035" fill="none" stroke="#0E3F73" stroke-width="2.4" marker-end="url(#arrow)"/></g>
+  <g><path d="M 390 790 C 420 790, 420 780, 450 780" fill="none" stroke="#0E3F73" stroke-width="2.4" marker-end="url(#arrow)"/><text x="426" y="779" class="label">opens</text></g> <g><path d="M 390 805 C 590 805, 590 790, 790 790" fill="none" stroke="#0E3F73" stroke-width="2.4" marker-end="url(#arrow)"/><text x="596" y="791.5" class="label">fetches</text></g> <g><path d="M 1130 790 C 1160 790, 1160 790, 1190 790" fill="none" stroke="#0E3F73" stroke-width="2.4" marker-end="url(#arrow)"/><text x="1166" y="784" class="label">analyzes</text></g> <g><path d="M 1520 790 C 1550 790, 1550 790, 1580 790" fill="none" stroke="#0E3F73" stroke-width="2.4" marker-end="url(#arrow)"/><text x="1556" y="784" class="label">uses</text></g>
+  <g><path d="M 410 1125 C 440 1125, 440 1125, 470 1125" fill="none" stroke="#0E3F73" stroke-width="2.4" marker-end="url(#arrow)"/><text x="446" y="1119" class="label">creates</text></g> <g><path d="M 800 1140 C 830 1140, 830 1140, 860 1140" fill="none" stroke="#0E3F73" stroke-width="2.4" marker-end="url(#arrow)"/><text x="836" y="1134" class="label">summarizes</text></g>
+  <g><path d="M 960 865 C 590 865, 590 1375, 220 1375" fill="none" stroke="#0E3F73" stroke-width="2.4" marker-end="url(#arrow)"/><text x="596" y="1114" class="label">returns</text></g> <g><path d="M 1355 885 C 1160 885, 1160 1375, 965 1375" fill="none" stroke="#0E3F73" stroke-width="2.4" marker-end="url(#arrow)"/><text x="1166" y="1124" class="label">creates</text></g>
+  <g><path d="M 370 1435 C 400 1435, 400 1435, 430 1435" fill="none" stroke="#0E3F73" stroke-width="2.4" marker-end="url(#arrow)"/></g> <g><path d="M 1130 1435 C 1160 1435, 1160 1435, 1190 1435" fill="none" stroke="#0E3F73" stroke-width="2.4" marker-end="url(#arrow)"/></g> <g><path d="M 1130 1465 C 1345 1465, 1345 1465, 1560 1465" fill="none" stroke="#0E3F73" stroke-width="2.4" marker-end="url(#arrow)"/></g>
+</svg>
